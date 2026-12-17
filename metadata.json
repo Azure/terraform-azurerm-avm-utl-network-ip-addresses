@@ -1,5 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/Azure/azure-verified-modules-tools/main/src/Avm.Authoring/Resources/Schemas/v1/avm-module-metadata.schema.json",
+  "moduleId": "avm-utl-network-ip-addresses",
+  "repository": "Azure/terraform-azurerm-avm-utl-network-ip-addresses",
   "moduleDisplayName": "AVM Network IP Addresses",
   "moduleDescription": "Azure Verified Utility Module for generating IPv4 CIDR address prefixes",
   "canonicalType": "network-ip-addresses",
